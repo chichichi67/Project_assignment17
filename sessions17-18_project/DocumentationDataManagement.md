@@ -4,7 +4,9 @@ Remember, data include metadata!
 
 ## Where do I store my files?
 - How and where are my files backed up and archived?
+On my local harddrive and online on the GitHub repository (synchronize changes).
 - How do you ensure that files are never without a backup?
+Good practice to commit changes every once in a while or at least after every working session. 
 - How do you ensure that there are back-ups and an archive over the longer term?
 - How do you implement version control? https://git-scm.com/book/ms/v2/Getting-Started-About-Version-Control
 
