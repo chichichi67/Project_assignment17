@@ -15,6 +15,11 @@ The following are guidelines to effectively read a scientific paper.
 **The hypothesis is that the plant metabolome shapes morphology, physiology and function and therefore correlates with functional traits. The second hypothesis is that if H1 is true, the metabolome describes plant life-history  variation (orthogonality).  The approach is to use plant functional trait concept to contextualize the plant metabolome abd interpret the variation in the plant metabolome. The Goal is to understanding plants better and to undersanding plants impacts on population community and ecosystem. 
 With chemoinformatics it is possible to translate metabolite identities into a targeted set of chemical properties and provide a bridge between identity and function**
 
+** the autors aim to answer the following questions: 
+1. Can the enormous chemical diversity of plant metabolites be reduced to a small number of meaningful metabolic functional traits?
+2. Are there common patterns of metabolic specialization among tropical and temperate plant species?
+3. Do metabolic traits describe the same ecological strategies as classical functional traits, or do they reveal additional, independent dimensions of plant functioning? **
+
 Read the last paragraph of the introduction; methods & results; first & last paragraphs of the discussion.
 - Pay special attention to figures and tables, both in the main and in the supplementary! Are these clear? Does their organization make sense to you? What is the take-home message of each one?
 
@@ -25,14 +30,17 @@ Read the last paragraph of the introduction; methods & results; first & last par
 
 **The autors claim that chemical properties explain metabolite composition better than metabolite family identity. Because some families (eg terpenoids) are either variable and overlapping or very distinct. This is shown by Fig. 2 ** 
 
-**two axes that explain the leaf metabolic specialization. One axis (is likely to describe leaf chemical defense strategies (reactive metabolites as toxins or antioxidants).The second axis likely relates to leaf longevity because of more large metabolites (long-live and storage). For both axes the authors also give alternative explanations. Fig. 3 should discribe this but is not really clear to me. p-values are given as evidence for correlation.  This indicates that metabolic trait variation is consistent with life-history theory. **
+**two axes that explain the leaf metabolic specialization. One axis is likely to describe leaf chemical defense strategies (reactive metabolites as toxins or antioxidants).The second axis likely relates to leaf longevity because of more large metabolites (long-live and storage). For both axes the authors also give alternative explanations. Fig. 3 should discribe this but is not really clear to me. p-values are given as evidence for correlation.  This indicates that metabolic trait variation is consistent with life-history theory. **
 
-To asses wheter the axes of leaf metabolic specialization are colinear or orthogonal to life-history strategies a PCA was performed with the 5 functional properties and classical traits in comparison. It revealls that species with productive trait valuse can produce leaves containing many simple polar metabolites and species with fast pace of life can produce leaves with large stabel metabolites**
+**To asses wheter the axes of leaf metabolic specialization are colinear or orthogonal to life-history strategies a PCA was performed with the 5 functional properties and classical traits in comparison. It revealls that species with productive trait valuse can produce leaves containing many simple polar metabolites and species with fast pace of life can produce leaves with large stabel metabolites. Traditional functional traits therefore do not capture all relevant dimensions of plant ecological strategies. Metabolomic information adds complementary information about plant form and function. **
 
 
 3. Note anything you think is either especially well done, interesting, or unclear.
 
-** unclear: what is "classical trait" and to what does it stand in contrast ? 
+** unclear: what is "classical trait" and to what does it stand in contrast ?** 
+
+** detected metabolic features are not necessarily fully identified metabolites. Only approximately 46% of tropical features and 33% of temperate features received metabolite annotations. And the data is converted into 'presence-or-absence' information. We don't know about the concentration of the metabolites.**
+
 
 
 *Do this while addressing points (1) and (2) above and then reading the rest of the paper.*
@@ -47,6 +55,8 @@ To asses wheter the axes of leaf metabolic specialization are colinear or orthog
 - *What are the authors' aims?*
 - *What did they do (measure/observe/analyze) in what system?*
 - *How well does the evidence support the conclusions?*
+
+** This study aimed to understand how the chemical composition of plant leaves varies between plant species and how it affects plant ecology and life-history strategy. They found out that five chemical properties (groups of metabolic traits) can capture most of the variation in leaf metabolism and thereby represents a method to classify and explain variation better than classical traits and families. This is an valuable finding for plant ecologist who might identify plant species with differences and similarities in their metabolome. The same method could be applied, not only to tropical and temperal plants, but also to study plants in more extreme environmental conditions. Furthermore, the study poses a fundamental framework to research plant response to environmental change (climae change). Metabolic traits offer a compelling approach to analyze plant variety on high-scale datasets and retreive a lot of information wit analysis potential from the dataset of the metabolomes. 
 
 *Use standardized terminology.*
 
