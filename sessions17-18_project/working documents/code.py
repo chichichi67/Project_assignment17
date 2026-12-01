@@ -4,18 +4,24 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 from sklearn.decomposition import PCA
+from pathlib import Path
+
+#### define ROOT directory as parent folder
+ROOT = Path(__file__).resolve().parents[0]
+DATA = ROOT / "Data Dryad" / "doi_10_5061_dryad_zpc866tdn__v20230731"
 
 
 #### load datasets
-mtbs_tropical_feaure_table= pd.read_csv('Data Dryad/doi_10_5061_dryad_zpc866tdn__v20230731/mtbs_tropical_leaf_feature_table.csv')
-mtbs_tropical_annotations= pd.read_table('Data Dryad/doi_10_5061_dryad_zpc866tdn__v20230731/mtbs_tropical_annotations.tsv')
-mtbs_tropical_gnps= pd.read_table('Data Dryad/doi_10_5061_dryad_zpc866tdn__v20230731/mtbs_tropical_gnps.tsv')
-species = pd.read_csv('Data Dryad/doi_10_5061_dryad_zpc866tdn__v20230731/try_species.csv')
+mtbs_tropical_feaure_table= pd.read_csv(DATA / "mtbs_tropical_leaf_feature_table.csv")
+mtbs_tropical_annotations= pd.read_table(DATA / "mtbs_tropical_annotations.tsv")
+mtbs_tropical_gnps= pd.read_table(DATA / "mtbs_tropical_gnps.tsv")
+species = pd.read_csv(DATA / "try_species.csv")
 
 #### data wrangling 
 
-# adapt the col names of mtbs_tropical_leaf_features to contain only the species name separated with an underscore. 
-mtbs_feature_clean = mtbs_tropical_feaure_table.copy()
+# adapt the col names of mtbs_tropical_leaf_features to contain only the species name separated with an underscore.
+# make a copy with float32 characters because otherwise the memory usage will be high.
+mtbs_feature_clean = mtbs_tropical_feaure_table.astype('float32')
 mtbs_feature_clean.columns = (
     mtbs_feature_clean.columns                          
     .astype(str)
@@ -45,9 +51,9 @@ annotations_nodupl= annotations_nodupl.drop_duplicates(subset='feature_id')
 def annotate (mtbs, annotations_nodupl): 
     mtbs_annotated= mtbs.copy()
     #add a column with index_id
-    mtbs_annotated['index_id']= pres_abs.index
+    mtbs_annotated['index_id']= mtbs_annotated.index
     #add a column with the annotated metabolite structure if it is existent (otherwise nan)
-    mtbs_annotated['annotated_molecular_formula'] = pres_abs['index_id'].map(
+    mtbs_annotated['annotated_molecular_formula'] = mtbs_annotated['index_id'].map(
     annotations_nodupl.set_index('feature_id')['structure_molecular_formula'])
     return mtbs_annotated
 
@@ -100,6 +106,6 @@ plt.axvline(0, color="grey", linewidth=0.5)
 plt.tight_layout()
 
 # save the figure as png
-plt.savefig('generated figures/figure.png')
+plt.savefig(ROOT/'generated figures/figure.png')
 
 
