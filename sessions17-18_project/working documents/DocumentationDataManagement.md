@@ -3,7 +3,7 @@ Meredith C. Schuman
 Remember, data include metadata!
 
 ## Where do I store my files?
-- How and where are my files backed up and archived?
+- How and where are my files backed up and archived? 
 On my local harddrive and online on the GitHub repository (synchronize changes).
 - How do you ensure that files are never without a backup?
 Good practice to commit changes every once in a while or at least after every working session. Synchronize changes to online GitHub repository. 
