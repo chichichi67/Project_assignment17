@@ -106,6 +106,6 @@ plt.axvline(0, color="grey", linewidth=0.5)
 plt.tight_layout()
 
 # save the figure as png
-plt.savefig(ROOT/'generated figures/figure.png')
+plt.savefig(ROOT/"Generated Figures"/"PCA_analysis.png")
 
 
