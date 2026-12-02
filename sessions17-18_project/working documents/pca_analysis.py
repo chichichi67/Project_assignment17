@@ -68,7 +68,7 @@ def sum_metabolites (df):
 
 # function to make binary matrix that assesses if a certain metabolite is present (1) or absent (0) in a certain species (threshold: 10e5)
 def transform_to_binary (df): 
-    df.iloc[:, 1:] = (df.iloc[:, 1: ] >= 5*10e5).astype(int)
+    df.iloc[:, 1:] = (df.iloc[:, 1: ] >= 10e4).astype(int)
     return df
 
 # define the new dataframes: 

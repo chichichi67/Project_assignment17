@@ -2,12 +2,13 @@
 This analysis is based on the dataset of Walker et al. (2023). The Data is provided in the Dryad repository under  https://doi.org/10.5061/dryad.zpc866tdn. Based on three datasets described below, a PCA analysis was performed, investigating the differences of metabolite occurence in tropical plant species. 
 
 The work was based with the following folder structuring: 
-Project_assignment17
-    sessions17-18_project
-        working documents 
-            Data Dryad
-                doi_10_5061_dryad_zpc866tdn__v20230731
-            Generated Figures
+
+Project_assignment17/
+└── sessions17-18_project/
+    └── working_documents/
+        ├── Data_Dryad/
+        │   └── doi_10_5061_dryad_zpc866tdn__v20230731/
+        └── Generated_Figures/
     
 The datasets used from the Dryad repository are described as following: 
 
@@ -43,3 +44,5 @@ The datasets used from the Dryad repository are described as following:
 	* family: family
 	* order: order
 	* group: group
+	
+Important disclaimer: 

@@ -21,6 +21,7 @@ With chemoinformatics it is possible to translate metabolite identities into a t
 3. Do metabolic traits describe the same ecological strategies as classical functional traits, or do they reveal additional, independent dimensions of plant functioning? **
 
 Read the last paragraph of the introduction; methods & results; first & last paragraphs of the discussion.
+
 - Pay special attention to figures and tables, both in the main and in the supplementary! Are these clear? Does their organization make sense to you? What is the take-home message of each one?
 
 
