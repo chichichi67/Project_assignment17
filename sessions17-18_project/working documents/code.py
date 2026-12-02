@@ -99,7 +99,7 @@ sns.scatterplot(data=pca_df,x="PC1",y="PC2",s=120)
 plt.xlabel(f"PC1 ({pca.explained_variance_ratio_[0]*100:.1f}%)")
 plt.ylabel(f"PC2 ({pca.explained_variance_ratio_[1]*100:.1f}%)")
 
-plt.title("PCA of plant species based on metabolite profiles")
+plt.title("PCA of tropical plant species based on metabolite occurance")
 plt.axhline(0, color="grey", linewidth=0.5)
 plt.axvline(0, color="grey", linewidth=0.5)
 
