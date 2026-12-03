@@ -10,6 +10,8 @@ Project_assignment17/
         │   └── doi_10_5061_dryad_zpc866tdn__v20230731/
         └── Generated_Figures/
     
+pca_analysis.py provides a script to perform the whole analysis at once. pca_analysis_workbook.ipynb contains additional inspection of the data, debug controls and outputs. 
+
 The datasets used from the Dryad repository are described as following: 
 
 # File name: mtbs_tropical_leaf_feature_table.csv
@@ -45,4 +47,4 @@ The datasets used from the Dryad repository are described as following:
 	* order: order
 	* group: group
 	
-Important disclaimer: 
+Important disclaimer: The authors of the published data from Walker et al. do not describe an abundance cutoff for the performed presence/absence conversion. Therefore, I used the threshold for MS peak detection which is reported to be 10e4  in the study of Walker et al. 

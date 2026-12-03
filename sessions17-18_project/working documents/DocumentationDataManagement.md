@@ -65,11 +65,13 @@ Reproducable: Document metadata clearly. Generate Code that is reusable (eg. rel
 ## How do you ensure compliance with CARE principles / equitable access and benefit-sharing?
 https://www.gida-global.org/care
 
-Collective Benefit:
+The data was retreived by Walker et al. Wheter the CARE principles were followed in their research process is mentioned in their metadata. As second user of the data, one is also responsible, that these principles were followed, if I want to use them. 
 
-Authority to Control: 
+Collective Benefit: Indigenous people (eg. people who lived where data from tropical plants were collected) should benefit from the data. Money should also go to equitable outcome, development and innovation. 
 
-Responsibility: 
+Authority to Control: rights and interests of indigenous people where data was retreived should be respected and empowered. Data for governance and governance for data. 
 
-Ethics: 
+Responsibility: Those that have contanct with indigenous people during data collection have responsibility for positive relationsships. Data should be grounded in the worldview (values and principles) of indigenous people. 
+
+Ethics: Indigenous peoples life and wellbeeing should be primary concern in data lifecycle. Justice and future use for indigenous community should be considered. No stigmatization, abuse of culture and knowledge of indiginous people. 
 

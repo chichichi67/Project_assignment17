@@ -11,7 +11,8 @@ ROOT = Path(__file__).resolve().parents[0]
 DATA = ROOT / "Data Dryad" / "doi_10_5061_dryad_zpc866tdn__v20230731"
 
 
-#### load datasets
+#### load the datasets retreived from Dryad repository (https://datadryad.org/stash/dataset/doi:10.5061/dryad.zpc866tdn).
+#### Data were downloaded on 2026-11-13 and stored in the working folder ('DSA103_project_assignment17/sessions17-18_project/working documents/') under 'Data Dryad/doi_10_5061_dryad_zpc866tdn__v20230731/'.
 mtbs_tropical_feaure_table= pd.read_csv(DATA / "mtbs_tropical_leaf_feature_table.csv")
 mtbs_tropical_annotations= pd.read_table(DATA / "mtbs_tropical_annotations.tsv")
 mtbs_tropical_gnps= pd.read_table(DATA / "mtbs_tropical_gnps.tsv")
@@ -66,7 +67,8 @@ def sum_metabolites (df):
     return df_summed_metabolites
 
 
-# function to make binary matrix that assesses if a certain metabolite is present (1) or absent (0) in a certain species (threshold: 10e5)
+# function to make binary matrix that assesses if a certain metabolite is presen
+# t (1) or absent (0) in a certain species (threshold: 10e4). 
 def transform_to_binary (df): 
     df.iloc[:, 1:] = (df.iloc[:, 1: ] >= 10e4).astype(int)
     return df
@@ -76,7 +78,7 @@ mtbs_annotated = annotate(mtbs_feature_clean, annotations_nodupl)
 df_summed_metabolites = sum_metabolites(mtbs_annotated)
 pres_abs = transform_to_binary(df_summed_metabolites)
 
-### perform a PCA to asses how metabolite composition describes species
+#### perform a PCA to asses how metabolite composition describes species
 
 # transpose the datamatrix first to rows = plant species, columns = metabolites
 pres_abs_t = pres_abs.set_index('annotated_molecular_formula').T
