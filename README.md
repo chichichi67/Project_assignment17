@@ -10,7 +10,13 @@ Project_assignment17/
         │   └── doi_10_5061_dryad_zpc866tdn__v20230731/
         └── Generated_Figures/
     
+Pipeline: 
+
+mtbs_tropical_leaf_feature_table.csv were annotated with the available metabolites identified in mtbs_tropical_annotations.tsv using the identifier feature_id. Species names were made consistent to merge the data.  Metabolite-isomers were not considered and duplicates were dropped. Peak areas corresponding to the same metabolite compound were summed. A binary matrix was generated where peak areas were converted to present/ absent (1/0) to capture the occurence of metabolites. A peakarea threshold of 10e4 was used. A PCA with two components was performed.
+
 pca_analysis.py provides a script to perform the whole analysis at once. pca_analysis_workbook.ipynb contains additional inspection of the data, debug controls and outputs. 
+
+Important disclaimer: The authors of the published data from Walker et al. do not describe an abundance cutoff for the performed presence/absence conversion. Therefore, I used the threshold for MS peak detection which is reported to be 10e4  in the study of Walker et al.
 
 The datasets used from the Dryad repository are described as following: 
 
@@ -47,4 +53,3 @@ The datasets used from the Dryad repository are described as following:
 	* order: order
 	* group: group
 	
-Important disclaimer: The authors of the published data from Walker et al. do not describe an abundance cutoff for the performed presence/absence conversion. Therefore, I used the threshold for MS peak detection which is reported to be 10e4  in the study of Walker et al. 
