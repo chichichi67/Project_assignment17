@@ -4,10 +4,15 @@ This analysis is based on the dataset of Walker et al. (2023). The Data is provi
 The work was based with the following folder structuring: 
 
 Project_assignment17/
+
 └── sessions17-18_project/
+
     └── working_documents/
+
         ├── Data_Dryad/
+
         │   └── doi_10_5061_dryad_zpc866tdn__v20230731/
+		
         └── Generated_Figures/
     
 Pipeline: 
