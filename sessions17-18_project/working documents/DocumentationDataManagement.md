@@ -34,6 +34,9 @@ Metadata should be in the same repository as the data itself.
 
 ## How are the integrity and traceability of my data and analyses ensured?
 - How do you ensure explicit and reproducible data curation and analysis (ideally using well-documented scripts including environment(s))?
+
+Create a virtual environment that can be used to reproduce the data (uv venv), including installed packages. Comment out every step, so that it is understandable and appliable also with other code if needed. 
+
 - How do you ensure the integrity of your raw data, i.e., that raw data are not modified?
 
 By always making copies of the raw data while modifying /wrangling it. 

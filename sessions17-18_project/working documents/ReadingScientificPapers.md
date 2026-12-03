@@ -8,7 +8,7 @@ The following are guidelines to effectively read a scientific paper.
 *Read the title and abstract. Summarize the claims in your own words or paste in the key sentences as a citation if they are very clear to you, for reference.*
 
 
-he autors claim that metabolic traits of leaves accross different plant species (tropical and temperate)  vary based on two mayor specialization functions: the leaf chemical defense spectrum and the expression of leaf longevity. In these traits the tropical and temperate species are similer, yet many trait combinations are very different between the plants.  This is a result of life-history strategies.
+The autors claim that metabolic traits of leaves accross different plant species (tropical and temperate)  vary based on two mayor specialization functions: the leaf chemical defense spectrum and the expression of leaf longevity. In these traits the tropical and temperate species are similer, yet many trait combinations are very different between the plants.  This is a result of life-history strategies.
 
 2. What are the authors’ hypotheses (or questions), tests (or ways they attempt to answer the questions), and conclusions? Are these supported? See also point 3.
 
@@ -24,7 +24,7 @@ Read the last paragraph of the introduction; methods & results; first & last par
 
 - Summarize the authors’ line of argument in your own words and note whether you think their arguments are supported, and why or why not (or if you can’t judge because something is unclear).
 
-**1. Five chemical properties (clusters) capture best the chemical variation in the leaf metabolome: size and structural complexity, bond conjugation and reactivity, polar intermolecular forces, polarity (atoms and bonds) and carbon bond saturation. This is suggested by figure 1A correlation matrix and performed PCA: the PCA of one of the fife subsets is equivalent to PCA with all properties. Comparison of PC of subsets confirms that selected properties capture leaf chemical variation. Here, it is not clear, what type of algorithm created the clusters. From the picture alone, one could also argue, that the clusters could have been defined differently. Also, how is "leaf metabolome variation defined?
+Five chemical properties (clusters) capture best the chemical variation in the leaf metabolome: size and structural complexity, bond conjugation and reactivity, polar intermolecular forces, polarity (atoms and bonds) and carbon bond saturation. This is suggested by figure 1A correlation matrix and performed PCA: the PCA of one of the fife subsets is equivalent to PCA with all properties. Comparison of PC of subsets confirms that selected properties capture leaf chemical variation. Here, it is not clear, what type of algorithm created the clusters. From the picture alone, one could also argue, that the clusters could have been defined differently. Also, how is "leaf metabolome variation defined?
 
 The autors claim that chemical properties explain metabolite composition better than metabolite family identity. Because some families (eg terpenoids) are either variable and overlapping or very distinct. This is shown by Fig. 2
 
